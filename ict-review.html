@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ICT Computer Systems - Bilingual Review 中英文复习</title>
+<style>
+:root{--primary:#1e40af;--accent:#3b82f6;--bg:#f0f4ff;--card:#fff;--text:#1e293b;--muted:#64748b;--border:#cbd5e1;--zh:#b45309;--tip:#fef3c7}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.75}
+header{background:linear-gradient(135deg,#1e3a8a,#3b82f6);color:#fff;padding:2.5rem 2rem;text-align:center}
+header h1{font-size:1.75rem} header p{opacity:.92;font-size:.95rem;margin-top:.4rem}
+nav{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--border);padding:.7rem;z-index:99;overflow-x:auto;white-space:nowrap;text-align:center}
+nav a{display:inline-block;margin:0 .35rem;padding:.35rem .7rem;color:var(--primary);text-decoration:none;border-radius:6px;font-size:.85rem}
+nav a:hover{background:#dbeafe}
+.container{max-width:980px;margin:0 auto;padding:1.5rem}
+section{background:var(--card);border-radius:12px;padding:1.5rem 2rem;margin-bottom:1.25rem;box-shadow:0 1px 4px rgba(0,0,0,.06);border:1px solid var(--border)}
+h2{color:var(--primary);font-size:1.35rem;border-bottom:2px solid #bfdbfe;padding-bottom:.5rem;margin-bottom:1rem}
+h3{font-size:1.05rem;margin:1rem 0 .5rem;color:#334155}
+.zh{color:var(--zh);font-size:.88em;display:block;margin-top:.15rem}
+.en{font-weight:500}
+table{width:100%;border-collapse:collapse;margin:.8rem 0;font-size:.88rem}
+th,td{border:1px solid var(--border);padding:.55rem .7rem;vertical-align:top}
+th{background:#eff6ff}
+.key{background:#eff6ff;border-left:4px solid var(--accent);padding:.9rem 1.1rem;margin:.7rem 0;border-radius:0 8px 8px 0}
+.tip{background:var(--tip);border-left:4px solid #f59e0b;padding:.75rem 1rem;margin:.7rem 0;font-size:.9rem;border-radius:0 8px 8px 0}
+.formula{background:#1e293b;color:#e2e8f0;padding:1rem;border-radius:8px;font-family:Consolas,monospace;font-size:.9rem;margin:.7rem 0}
+.day{border-left:4px solid var(--primary);padding:.9rem 1.1rem;margin:.6rem 0;background:#f8fafc;border-radius:0 8px 8px 0}
+.day h4{color:var(--primary);margin-bottom:.3rem}
+.tag{font-size:.7rem;padding:.1rem .4rem;border-radius:3px;background:#dbeafe;color:#1d4ed8;margin-right:.25rem}
+footer{text-align:center;padding:2rem;color:var(--muted);font-size:.85rem}
+@media print{nav{display:none}}
+</style>
+</head>
+<body>
+<header>
+<h1>ICT Computer Systems — Bilingual Review</h1>
+<p>ICT for iGeneration (F.1–F.3) + Workbook 全 6 章 | 考试用英文 · 复习中英对照</p>
+<p>14-Day Plan · 每日 45–60 min · Day 14 → <code>ict-mock-exam.html</code> (110 marks, auto-score Parts A–C)</p>
+</header>
+<nav>
+<a href="#plan">Plan 计划</a><a href="#ch1">Ch1</a><a href="#ch2">Ch2 I/O</a><a href="#ch3">Ch3</a>
+<a href="#ch4">Ch4 CPU</a><a href="#ch5">Ch5 Storage</a><a href="#ch6">Ch6 Software</a>
+<a href="#binary">Binary</a><a href="#tips">Exam Tips</a>
+</nav>
+<div class="container">
+
+<section id="plan">
+<h2>📅 14-Day Review Plan / 十四天复习计划</h2>
+<div class="day"><h4>Day 1 — What is a computer? / 什么是电脑</h4>
+<span class="tag">MCQ</span><span class="tag">T/F</span><span class="tag">Matching</span>
+<ul><li><span class="en">Three features: input, process, output</span><span class="zh">三大特征：输入、处理、输出</span></li>
+<li><span class="en">IPO cycle — order: Input → Process → Output</span><span class="zh">IPO 顺序：输入 → 处理 → 输出</span></li>
+<li>Workbook §1.1–1.4</li></ul></div>
+<div class="day"><h4>Day 2 — Computer types & development / 电脑类型与发展</h4>
+<ul><li><span class="en">Supercomputer, desktop, laptop, tablet, smartphone, wearable</span><span class="zh">超级电脑、桌面、笔记本、平板、手机、可穿戴设备</span></li>
+<li><span class="en">Alan Turing, Intel, Apple, OpenAI matching</span><span class="zh">历史人物配对</span></li>
+<li><span class="en">VR, Arduino, Maker Culture, smartwatch privacy</span><span class="zh">VR、Arduino、创客文化、智能手表隐私</span></li></ul></div>
+<div class="day"><h4>Day 3 — Input devices (1) / 输入设备（上）</h4>
+<ul><li>QWERTY keyboard, barcode scanner, webcam (720p), touchscreen = input+output</li>
+<li>Workbook §2.1 MCQ 1–8</li></ul></div>
+<div class="day"><h4>Day 4 — Input (2) + Output devices / 输入（下）+ 输出设备</h4>
+<ul><li>Joystick, trackball, 3D scanner; printer types: inkjet, thermal, laser, dot-matrix</li>
+<li><span class="en">Screen vs printer output; soft copy vs hard copy</span><span class="zh">屏幕输出 vs 打印输出；软拷贝 vs 硬拷贝</span></li>
+<li>Workbook §2.2–2.4</li></ul></div>
+<div class="day"><h4>Day 5 — System unit / 系统单元</h4>
+<ul><li>CPU, motherboard, power supply, storage — NOT monitor/printer</li>
+<li>CPU vs GPU comparison table</li></ul></div>
+<div class="day"><h4>Day 6 — CPU components / CPU 组成</h4>
+<ul><li>ALU, CU, Registers — CU instructs ALU</li>
+<li>Workbook §4.1</li></ul></div>
+<div class="day"><h4>Day 7 — Processing capacity / 处理能力</h4>
+<ul><li>Cores, clock rate (GHz), word length (bits)</li>
+<li>Quad-core ≠ always faster; changing monitor won't speed up CPU</li>
+<li>Leon streaming scenario — choose more cores for multitasking</li></ul></div>
+<div class="day"><h4>Day 8 — Cooling + Data units / 散热 + 数据单位</h4>
+<ul><li>Air vs liquid cooling; 1 MB = 1024 KB</li></ul></div>
+<div class="day"><h4>Day 9 — Primary storage / 主存储器</h4>
+<ul><li>Register → RAM → (Cache); RAM volatile, ROM non-volatile</li>
+<li>Register inside CPU; startup instructions in ROM</li></ul></div>
+<div class="day"><h4>Day 10 — Secondary storage + Cloud / 辅助存储 + 云存储</h4>
+<ul><li>CD-ROM read-only; DVD-RW rewritable; SSD vs HDD</li>
+<li>Cloud: accessibility vs Internet dependency</li>
+<li>Ken Computer A vs B selection</li></ul></div>
+<div class="day"><h4>Day 11 — Binary numbers / 二进制</h4>
+<ul><li>Binary→decimal (powers of 2); decimal→binary (short division by 2)</li>
+<li>2-bit max = 4 values; practice Workbook §5.7–5.8</li></ul></div>
+<div class="day"><h4>Day 12 — System & application software / 系统与应用软件</h4>
+<ul><li>OS, driver, utility vs productivity, communication, multimedia</li>
+<li>Defragmenter, anti-virus, disk defragmenter functions</li></ul></div>
+<div class="day"><h4>Day 13 — Comprehensive review / 综合复习</h4>
+<ul><li>Redo workbook wrong answers; review confusion table below</li></ul></div>
+<div class="day"><h4>Day 14 — Mock exam / 模拟测验</h4>
+<ul><li>Complete <code>ict-mock-exam.html</code> (90 min, English)</li></ul></div>
+</section>
+
+<section id="ch1">
+<h2>Chapter 1 — What is a computer? / 什么是电脑</h2>
+<div class="key"><span class="en"><strong>Definition:</strong> A machine that receives data (input), processes information (process), and outputs results (output).</span>
+<span class="zh"><strong>定义：</strong>接收数据、处理信息、输出结果的机器。</span></div>
+<h3>Computer examples / 电脑例子</h3>
+<table><tr><th>✅ Is a computer</th><th>❌ Not a computer</th><th>Contains a computer</th></tr>
+<tr><td>Calculator, POS, ATM, tablet, smartphone</td><td>Light bulb, electric fan, kettle</td><td>Auto AC, aircraft autopilot</td></tr>
+<tr><td><span class="zh">计算器、收银机、ATM、平板、手机</span></td><td><span class="zh">灯泡、电风扇、热水壶</span></td><td><span class="zh">自动空调、飞机自动驾驶</span></td></tr></table>
+<h3>IPO Cycle / 输入-处理-输出循环</h3>
+<table><tr><th>Stage</th><th>中文</th><th>Example</th></tr>
+<tr><td>Input</td><td>输入</td><td>Type on keyboard; insert ATM card</td></tr>
+<tr><td>Process</td><td>处理</td><td>CPU executes instructions</td></tr>
+<tr><td>Output</td><td>输出</td><td>Text on screen; cash from ATM</td></tr></table>
+<h3>Computer types / 电脑分类</h3>
+<table><tr><th>Type</th><th>中文</th><th>Use</th></tr>
+<tr><td>Supercomputer</td><td>超级电脑</td><td>Weather simulation, DNA analysis, AlphaGo</td></tr>
+<tr><td>Desktop / Laptop / Tablet / Smartphone</td><td>桌面/笔记本/平板/手机</td><td>Home, office, education, entertainment</td></tr>
+<tr><td>Wearable (smartwatch, smartglasses)</td><td>可穿戴设备</td><td>Health sensors, NFC payment</td></tr></table>
+<div class="tip"><span class="en">⚠️ ATM is NOT a mobile device. ATM card with chip is NOT a computer.</span>
+<span class="zh">⚠️ ATM 不是移动设备；带芯片的 ATM 卡本身不是电脑。</span></div>
+<h3>History matching / 历史配对</h3>
+<table><tr><th>Event</th><th>Person/Company</th></tr>
+<tr><td>Turing machine (1936)</td><td>Alan Turing</td></tr>
+<tr><td>First microprocessor (1971)</td><td>Intel</td></tr>
+<tr><td>Macintosh with GUI</td><td>Apple</td></tr>
+<tr><td>GPT-4 large language model</td><td>OpenAI</td></tr></table>
+<h3>Current &amp; future development / 电脑发展与未来科技</h3>
+<table><tr><th>Topic</th><th>中文</th><th>Key points</th></tr>
+<tr><td>AlphaGo</td><td>AlphaGo 围棋程序</td><td>Runs on a <strong>supercomputer</strong>; also used for weather simulation, DNA analysis</td></tr>
+<tr><td>VR headset</td><td>VR 头戴装置</td><td>Common use: <strong>gaming</strong>; MUST contain a built-in screen</td></tr>
+<tr><td>Smartglasses</td><td>智能眼镜</td><td>Type of <strong>wearable computer</strong></td></tr>
+<tr><td>Arduino</td><td>Arduino 开发板</td><td><strong>Programmable circuit board</strong>; small (NOT laptop-motherboard size); extra components can be added</td></tr>
+<tr><td>Maker Culture</td><td>创客文化</td><td>Design &amp; build customised objects/machines using technology (e.g. DIY robotics)</td></tr></table>
+<h3>Smartwatch / 智能手表</h3>
+<table><tr><th>Feature</th><th>中文</th><th>Exam note</th></tr>
+<tr><td>Health sensors</td><td>健康传感器</td><td>Heart rate, blood pressure → cooperates with <strong>healthcare</strong> industry</td></tr>
+<tr><td>Smartcard emulator</td><td>智能卡模拟</td><td>Can emulate payment card, door access card, Student/Staff ID</td></tr>
+<tr><td>Privacy risk</td><td>隐私风险</td><td>Remote access to microphone is dangerous — others may listen secretly</td></tr></table>
+<div class="tip"><span class="en">⚠️ Smartwatch privacy: hackers may also access location data and personal information stored on the device.</span>
+<span class="zh">⚠️ 智能手表隐私：黑客还可能获取位置数据及设备上的个人资料。</span></div>
+</section>
+
+<section id="ch2">
+<h2>Chapter 2 — Input & Output Devices / 输入输出设备</h2>
+<h3>Input devices / 输入设备</h3>
+<table><tr><th>Device</th><th>中文</th><th>Notes</th></tr>
+<tr><td>Keyboard (QWERTY)</td><td>键盘</td><td>Most common layout</td></tr>
+<tr><td>Mouse / Touchpad / Trackball</td><td>鼠标/触控板/轨迹球</td><td>Pointing devices; trackball needs less desk space</td></tr>
+<tr><td>Touchscreen</td><td>触摸屏</td><td><strong>Both input AND output</strong></td></tr>
+<tr><td>Barcode scanner</td><td>条码扫描器</td><td>Higher accuracy & speed than keyboard; used at POS</td></tr>
+<tr><td>Webcam</td><td>摄像头</td><td>Spec: resolution (e.g. 720p) — NOT storage or word length</td></tr>
+<tr><td>Microphone</td><td>麦克风</td><td>Sound <strong>input</strong> (not output!)</td></tr>
+<tr><td>Joystick / 3D scanner</td><td>操纵杆/3D扫描仪</td><td>Gaming; 3D scanner: high accuracy but high cost</td></tr></table>
+<h3>Output devices / 输出设备</h3>
+<table><tr><th>Device</th><th>中文</th><th>Notes</th></tr>
+<tr><td>Monitor / Projector</td><td>显示器/投影仪</td><td>Screen output</td></tr>
+<tr><td>Speaker</td><td>扬声器</td><td>Sound output</td></tr>
+<tr><td>Inkjet printer</td><td>喷墨打印机</td><td>High-quality colour posters</td></tr>
+<tr><td>Thermal printer</td><td>热敏打印机</td><td>POS receipts; fast printing</td></tr>
+<tr><td>Laser printer</td><td>激光打印机</td><td>Consumable = <strong>toner powder</strong></td></tr>
+<tr><td>Dot-matrix printer</td><td>针式打印机</td><td>—</td></tr>
+<tr><td>3D printer</td><td>3D打印机</td><td>Prints 3D objects</td></tr></table>
+<h3>Printer specs / 打印机规格</h3>
+<p><span class="en">dpi (dots per inch), ppm (pages per minute), colour printing</span>
+<span class="zh">分辨率、每分钟页数、彩色打印</span></p>
+<div class="tip"><span class="en">⚠️ Clock rate (Hz) is NOT a printer specification. Webcam is input, NOT output.</span>
+<span class="zh">⚠️ 时钟频率不是打印机规格。Webcam 是输入设备。</span></div>
+<h3>Screen vs Printer output / 屏幕 vs 打印输出</h3>
+<table><tr><th></th><th>Screen (soft copy)</th><th>Printer (hard copy)</th></tr>
+<tr><td>Advantage</td><td>Interactive elements; no extra device needed</td><td>Portable hard copy</td></tr>
+<tr><td>Power</td><td>Power required to display</td><td>Power required to print</td></tr>
+<tr><td>中文</td><td>软拷贝；可显示互动元素</td><td>硬拷贝；可携带纸质输出</td></tr></table>
+</section>
+
+<section id="ch3">
+<h2>Chapter 3 — System Unit / 系统单元</h2>
+<div class="key"><span class="en">Core components: CPU, Motherboard, Power Supply, Storage devices</span>
+<span class="zh">核心组件：CPU、主板、电源、存储设备</span></div>
+<table><tr><th>Component</th><th>中文</th><th>Function</th></tr>
+<tr><td>CPU</td><td>中央处理器</td><td>Like the <strong>brain</strong>; performs logical operations</td></tr>
+<tr><td>Motherboard</td><td>主板</td><td>Main circuit board; holds CPU, RAM, interfaces</td></tr>
+<tr><td>Power Supply</td><td>电源</td><td>Supplies different voltages; often has a fan</td></tr>
+<tr><td>Storage (HDD/SSD/RAM)</td><td>存储设备</td><td>Keeps data</td></tr></table>
+<h3>CPU vs GPU</h3>
+<table><tr><th></th><th>CPU</th><th>GPU</th></tr>
+<tr><td>Usage</td><td>Many different kinds of tasks</td><td>Graphic rendering</td></tr>
+<tr><td>Cores</td><td>Fewer cores</td><td>More cores</td></tr>
+<tr><td>中文</td><td>通用处理</td><td>图形渲染</td></tr></table>
+<div class="tip"><span class="en">⚠️ Monitor, printer, keyboard are NOT inside the system unit. SD Card is NOT a main component.</span>
+<span class="zh">⚠️ 显示器、打印机、键盘不属于系统单元。SD 卡不是主要组件。</span></div>
+</section>
+
+<section id="ch4">
+<h2>Chapter 4 — CPU / 中央处理器</h2>
+<h3>Three components / 三大组件</h3>
+<table><tr><th>Component</th><th>中文</th><th>Function</th></tr>
+<tr><td>ALU</td><td>算术逻辑单元</td><td>Arithmetic (+−×÷) and logical (AND, OR, NOT) operations</td></tr>
+<tr><td>CU</td><td>控制单元</td><td>Interprets instructions; <strong>instructs the ALU</strong></td></tr>
+<tr><td>Registers</td><td>寄存器</td><td>Temporary storage inside CPU; small but very fast</td></tr></table>
+<h3>Processing capacity factors / 处理能力三要素</h3>
+<table><tr><th>Factor</th><th>中文</th><th>Explanation</th></tr>
+<tr><td>Number of cores</td><td>核心数</td><td>Dual-core=2, Quad-core=4; more cores → better multitasking</td></tr>
+<tr><td>Clock rate</td><td>时钟频率</td><td>MHz/GHz; higher → more instructions per second</td></tr>
+<tr><td>Word length</td><td>字长</td><td>32-bit or 64-bit; bits processed at one time</td></tr></table>
+<h3>Cooling / 散热</h3>
+<p><span class="en"><strong>Air cooling:</strong> fan + heat sink, low cost, more noise</span><span class="zh">风冷：风扇+散热片，成本低，噪音大</span></p>
+<p><span class="en"><strong>Liquid cooling:</strong> more efficient, less noise, higher cost, spillage risk</span><span class="zh">水冷：效率高、噪音小，成本高、有泄漏风险</span></p>
+<div class="tip"><span class="en">⚠️ More cores ≠ always faster (compare clock rate too). Monitor size/keyboard change won't increase CPU speed.</span>
+<span class="zh">⚠️ 核心多不一定更快。换显示器不能提升 CPU 速度。</span></div>
+<h3>Scenario: Leon the streamer / 情景题</h3>
+<p><span class="en">Running games + streaming + browser + IM → choose CPU with <strong>more cores</strong> (Brand A: 8 cores vs Brand B: 2 cores).</span>
+<span class="zh">同时运行游戏、直播、浏览器 → 选核心数多的 CPU。</span></p>
+</section>
+
+<section id="ch5">
+<h2>Chapter 5 — Storage Devices / 存储设备</h2>
+<h3>Data units / 数据单位</h3>
+<div class="formula">1 KB = 1024 bytes &nbsp;|&nbsp; 1 MB = 1024 KB &nbsp;|&nbsp; 1 GB = 1024 MB
+<span class="zh" style="color:#fcd34d">存储用二进制（binary），不是十进制</span></div>
+<h3>Storage hierarchy (fast → slow) / 存储层次</h3>
+<table><tr><th>Speed ↑</th><th>Device</th><th>中文</th><th>Volatile?</th></tr>
+<tr><td>Fastest</td><td>Register</td><td>寄存器</td><td>Yes (in CPU)</td></tr>
+<tr><td>↓</td><td>Cache</td><td>缓存</td><td>Yes</td></tr>
+<tr><td>↓</td><td>RAM</td><td>内存</td><td>Yes — data lost when power off</td></tr>
+<tr><td>↓</td><td>SSD</td><td>固态硬盘</td><td>No; flash memory chips</td></tr>
+<tr><td>Slowest</td><td>HDD</td><td>机械硬盘</td><td>No; larger capacity, more noise</td></tr></table>
+<h3>Primary vs Secondary / 主存储 vs 辅助存储</h3>
+<table><tr><th>Primary</th><th>Secondary</th></tr>
+<tr><td>Register, Cache, RAM, ROM</td><td>HDD, SSD, USB, CD-ROM, DVD, SD card</td></tr>
+<tr><td><span class="zh">寄存器、缓存、内存、只读存储器</span></td><td><span class="zh">硬盘、U盘、光盘等</span></td></tr></table>
+<h3>Key facts / 要点</h3>
+<ul>
+<li><span class="en">ROM stores startup instructions; RAM is volatile</span><span class="zh">ROM 存启动指令；RAM 断电丢失数据</span></li>
+<li><span class="en">Register is inside CPU; holds data when power off: SSD + ROM (not RAM)</span><span class="zh">寄存器在 CPU 内；断电仍保留：SSD 和 ROM</span></li>
+<li><span class="en">CD-ROM: read-only, CANNOT edit</span><span class="zh">CD-ROM 只读不可改写</span></li>
+<li><span class="en">DVD-RW: can store video, data can be edited, non-volatile</span><span class="zh">DVD-RW 可存视频、可编辑</span></li>
+<li><span class="en">SSD: less noise, faster, flash memory; HDD: cheaper, more capacity</span><span class="zh">SSD 更安静更快；HDD 更便宜容量大</span></li>
+</ul>
+<h3>Capacity calculations / 容量计算</h3>
+<p><span class="en">5 × 2GB = 10GB on 4.7GB DVDs → min 3 DVDs</span><span class="zh">5个2GB视频需至少3张DVD</span></p>
+<p><span class="en">20GB file at 20MB/s → 20480÷20 = 1024s ≈ <strong>17 minutes</strong></span><span class="zh">20GB以20MB/s读取约17分钟</span></p>
+<h3>Cloud storage / 云存储</h3>
+<table><tr><th>Advantage</th><th>Disadvantage</th></tr>
+<tr><td>Access anywhere via Internet</td><td>Needs Internet connection</td></tr>
+<tr><td>No hardware setup cost</td><td>Security concerns; time lag; ongoing payment</td></tr>
+<tr><td><span class="zh">随处访问</span></td><td><span class="zh">需网络；安全/延迟/费用</span></td></tr></table>
+<h3>Upgrade advice: Karl / 升级建议</h3>
+<p><span class="en">Slow with many apps → upgrade <strong>RAM</strong> (running applications). Also consider CPU.</span>
+<span class="zh">运行程序慢 → 升级 RAM；也可考虑 CPU。</span></p>
+<h3>Scenario: Ken chooses a computer / Ken 购机</h3>
+<table><tr><th></th><th>Computer A</th><th>Computer B</th></tr>
+<tr><td>CPU</td><td>2.1 GHz Dual-Core</td><td>2.6 GHz Quad-Core</td></tr>
+<tr><td>RAM</td><td>4 GB DDR4</td><td>16 GB DDR4</td></tr>
+<tr><td>Storage</td><td>320 GB HDD</td><td>320 GB SSD + 1 TB HDD</td></tr>
+<tr><td>Graphics card</td><td>None</td><td>4 GB Video RAM</td></tr>
+<tr><td>Cooling</td><td>Fan cooling</td><td>Fan cooling</td></tr></table>
+<div class="key"><span class="en"><strong>HD video editing:</strong> Choose <strong>Computer B</strong> — more CPU cores, more RAM, SSD for faster access, and a graphics card for video processing.</span>
+<span class="zh"><strong>剪辑 HD 视频：</strong>选 <strong>Computer B</strong> — 核心更多、内存更大、有 SSD 和显卡。</span></div>
+<p><span class="en"><strong>Quiet cooling:</strong> Both use fan cooling, so neither is truly silent — SSD in B is quieter than HDD when reading/writing, but cooling type is the same.</span>
+<span class="zh"><strong>静音散热：</strong>两者都是风冷；B 的 SSD 读写比 HDD 安静，但散热方式相同。</span></p>
+<p><span class="en"><strong>DVD capacity:</strong> 5 × 2 GB = 10 GB → need at least <strong>3</strong> DVDs (4.7 GB each).</span>
+<span class="zh"><strong>DVD 容量：</strong>5 个 2GB 视频共 10GB → 至少需要 <strong>3</strong> 张 4.7GB DVD。</span></p>
+</section>
+
+<section id="ch6">
+<h2>Chapter 6 — Software / 软件</h2>
+<h3>System software / 系统软件</h3>
+<table><tr><th>Type</th><th>中文</th><th>Examples</th><th>Function</th></tr>
+<tr><td>Operating System</td><td>操作系统</td><td>Windows, macOS, Android, iOS</td><td>Interface between human and machine; manages resources</td></tr>
+<tr><td>Driver</td><td>驱动程序</td><td>Printer driver, USB driver</td><td>Lets OS communicate with hardware</td></tr>
+<tr><td>Utility program</td><td>实用程序</td><td>Anti-virus, firewall, disk defragmenter, backup</td><td>Extra system functions</td></tr></table>
+<h3>Application software / 应用软件</h3>
+<table><tr><th>Type</th><th>中文</th><th>Examples</th></tr>
+<tr><td>Productivity</td><td>生产力软件</td><td>Word, Excel, PowerPoint (NOT web browser)</td></tr>
+<tr><td>Communication</td><td>通讯软件</td><td>Web browser, email</td></tr>
+<tr><td>Multimedia</td><td>多媒体软件</td><td>Photoshop, Premiere, Audacity</td></tr></table>
+<h3>Key distinctions / 易混淆</h3>
+<ul>
+<li><span class="en">Web browser = application software (NOT system software)</span><span class="zh">浏览器是应用软件</span></li>
+<li><span class="en">Internet Explorer = NOT an operating system</span><span class="zh">IE 不是操作系统</span></li>
+<li><span class="en">Windows Defender = utility program</span><span class="zh">Windows Defender 是实用程序</span></li>
+<li><span class="en">Disk defragmenter reorganises files (NOT delete old files)</span><span class="zh">磁盘整理是重组文件，不是删除旧文件</span></li>
+<li><span class="en">Defragmenter reduces hard disk access time</span><span class="zh">碎片整理可加快硬盘访问</span></li>
+<li><span class="en">First software to install on new PC = Operating System</span><span class="zh">新电脑必须先装操作系统</span></li>
+</ul>
+</section>
+
+<section id="binary">
+<h2>Chapter 5.7–5.8 / Ch8 — Binary Numbers / 二进制</h2>
+<h3>Binary → Decimal / 二进制转十进制</h3>
+<div class="formula">Multiply each digit by its power of 2, then add up.
+例: 1011₂ = 1×2³ + 0×2² + 1×2¹ + 1×2⁰ = 8+0+2+1 = <strong>11</strong>
+10110111₂ = 128+0+32+16+0+4+2+1 = <strong>183</strong></div>
+<h3>Decimal → Binary / 十进制转二进制</h3>
+<div class="formula">Short division by 2, record remainders, read bottom-up.
+例: 42₁₀ → 101010₂
+<span class="zh">用短除法连续除以2，记录余数，从下往上读</span>
+⚠️ NOT long division!</div>
+<h3>Quick reference / 速查</h3>
+<table><tr><th>Binary</th><th>Decimal</th><th>Binary</th><th>Decimal</th></tr>
+<tr><td>1111₂</td><td>15</td><td>10110111₂</td><td>183</td></tr>
+<tr><td>11111111₂</td><td>255</td><td>1100101₂</td><td>101</td></tr>
+<tr><td colspan="2">2-bit max values = 4 (00, 01, 10, 11)</td><td colspan="2">1 MB = 1024 KB</td></tr></table>
+</section>
+
+<section id="tips">
+<h2>📝 Exam Tips / 应试技巧</h2>
+<h3>Question type strategies / 题型策略</h3>
+<table><tr><th>Type</th><th>Strategy 策略</th></tr>
+<tr><td>MCQ (1)(2)(3)</td><td>Judge each statement T/F first, then pick combination</td></tr>
+<tr><td>True/False</td><td>Watch for MUST, ONLY, always, all</td></tr>
+<tr><td>Matching</td><td>Fill certain ones first; use elimination</td></tr>
+<tr><td>Structured / IPO</td><td>Write complete sentences; clearly state Input, Process, Output</td></tr>
+<tr><td>Capacity calc</td><td>Total size ÷ medium size, round UP</td></tr>
+<tr><td>Speed calc</td><td>Convert GB→MB first (×1024), then divide by MB/s</td></tr></table>
+<h3>High-frequency traps / 高频陷阱</h3>
+<table><tr><th>A</th><th>B</th><th>区别</th></tr>
+<tr><td>Microphone</td><td>Speaker</td><td>Input vs Output</td></tr>
+<tr><td>Webcam</td><td>Monitor</td><td>Input vs Output</td></tr>
+<tr><td>CU</td><td>ALU</td><td>CU commands; ALU calculates</td></tr>
+<tr><td>RAM</td><td>ROM</td><td>Volatile vs Non-volatile</td></tr>
+<tr><td>Soft copy</td><td>Hard copy</td><td>Screen vs Printer</td></tr>
+<tr><td>System software</td><td>Application software</td><td>OS/Driver/Utility vs Word/Browser</td></tr>
+<tr><td>Clock rate</td><td>Word length</td><td>Speed (GHz) vs Data width (bits)</td></tr>
+<tr><td>Short division</td><td>Long division</td><td>Decimal→Binary uses short division</td></tr></table>
+</section>
+
+</div>
+<footer>ICT Computer Systems Bilingual Review · Updated 2026-06-14 · Pair with <code>ict-mock-exam.html</code> (English exam, 110 marks)</footer>
+</body>
+</html>

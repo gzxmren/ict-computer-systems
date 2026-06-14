@@ -1,0 +1,1588 @@
+
+============================================================
+photo_2026-06-10_16-37-52.jpg
+============================================================
+Karina SSE COMPUTERSISTENS
+aS Sees Tet
+Ee What is a computer? 2
+Input and output (I/O) devices 9
+Es System Unit %
+| 4 | Central processing unit (CPU) 18 ‘
+5 | Storage devices 22 \
+| 6 | Software 32
+t
+> f
+~ 3
+bs ‘ =a.
+aaa eae ED r
+‘ |
+
+
+============================================================
+photo_2026-06-10_16-38-13.jpg
+============================================================
+ee
+; : 7
+fa What is 2 computer! |
+aaa |
+wii - te Choice Questions |
+ei * following criteria is/are feature(s) of computer? Q
+2 Which of the follc B
+oe, (a) Can accept data input
+i (2) Can process information
+(3) Can output a result
+" A. (1) and (2) |
+“4 B. (2) and (3)
+C. (3) only
+D. (1), (2) and G3)
+: 3 Which of the following are examples of computer? a
+(1) Calculator
+(2) POS terminal
+a (3) ATM card with chip
+= (4) Keyboard
+A. (1) and (2)
+B. (1), (2) and (3)
+C. (4), 2) and (4) |
+D. (1), (2) and (3) |
+|
+7 (3 Which of the following machines contain a computer? @ |
+(1) Air-conditioner with automatic temperature control |
+(2) Vacuum cleaner with only an on/off switch |
+. (3) Passenger aircraft with autopilot system |
+= A. (1) and (2) |
+B. (1) and (3)
+C. (2) and (3)
+D. (1),(2) and (3)
+'
+True or False Questions
+| (A light bulb is an example of computer. ‘True @
+| (2) An ATM is a mobile device with a touchscreen, Tre Ea
+p False
+(8) A tablet computer is more portable than a desktop computer. J clit
+@ A calculator is an example of computer. rue) 4
+a -_
+
+
+============================================================
+photo_2026-06-10_16-38-19.jpg
+============================================================
+les CHAPTER1
+Which c following 1s)dte e we
+5) Which of the following is/are computer(s)? Tick (/) the appropriate boxes below.
+= 2 pe ) i .
+= 4 | an “= ie
+ae 0 wy b
+.) PERSE: ee
+d LJ , - rE
+0 0 yY
+(42 J Input-Process-Output cycle
+Multiple Choice Questions
+(F) Arrange the stages of information processing.
+(1) Input
+(2) Output
+(3) Process
+A. (1)>(2)>G)
+B. (1)>(3)>Q)
+C. (2)>(1)>3)
+D. (3)2(1)>(2)
+True or False Questions
+(@) If wrong data and instructions are given at the input stag the output will be (ing) False
+inaccurate. y True ic)
+{2 A computer is able to display user input without any processing. a5 1)
+(3) Flicking a switch to light a bulb is an example of the FP-O ae
+
+
+============================================================
+photo_2026-06-10_16-38-26.jpg
+============================================================
+ua a |, eae i es ”
+1 a a sa i F hints? Wig aati
+a ee i sO
+Nine) anaes sas
+Bi r a
+/ Matching acs and output of the events below. |
+Hy Match the input, proce en |
+a. emp Vang acalculator to calculate the sum of numbers : |
+Pm [eink B.The reli shown _ Cre the este bate
+input 2 fe [Process _A___ —-
+mn " [ig Double click to open a document.
+‘ | A-The document is shown on the computer. B. User double clicks the mouse
+lo. The double click is converted into a command which opens the document.
+— ee eae oo TTS [Oupues A)
+Ves [IB) Using « microwave oven to cook food.
+— | A. Put food into the microwave oven and select the required power and time.
+| B. Take out the cooked food _C. Food is cooked by microwave
+eo |(@ Cash withdrawal from the ATM.
+4 | A Insert the ATM card, enter the PIN and the required amount of cash.
+B. ATM executes the commands and counts the banknotes _C.Take the cash
+bi 7 Structured Questions |
+: G@ Amy's using the mobile voice assistant to (2) Chris is asking Generative Al fi
+” iD 1 = Le,
+" ask about today’s weather. Describe the ChatGPT) to generate animage.Desctie
+: " input, process and output of using the the input, process and output of using
+i. oe Sear: Generative AI. |
+— input: Tnput: |
+— : |
+es =e G (cé . \
+: mal lack ssistont —acks LhataPl te generate
+Process? an image |
+: Proc&s? |
+= finds the ; ‘ |
+a Ces an imal
+ae Output:
+oe : \
+— Be Output:
+ee ea
+ee nECKS fo day,’
+aoe weal} er enerate. mine |
+eee sat
+0 '
+oe
+: |
+4
+
+
+============================================================
+photo_2026-06-10_16-38-32.jpg
+============================================================
+J ee Qa eae
+= ihe ill SME iy
+3 CHAPTER 1 é
+12 ) Different types of computers -
+ee:
+Multiple Choice Questions _
+1) Which of the following tasks requires a supereomputer? @ 7 i
+A. Weather simulation UC
+B. School database management 2
+C. Video game playing Se
+D. Web server hosting
+2) Frontier (OLCF-5) is the fastest computer in the world as in 2023. In which areas (©) ba
+should this kind of computers be widely used? va
+(1) Playing HD video clips Ce ,
+(2) DNA analysis a
+(3) Weather forecasting oe
+A. (1) and (2) only _.
+B, (1) and (3) only
+C. (2) and (3) only
+D. (1), (2) and (3) ae
+SS
+False Questions V2
+True or False Gey Be ee
+iter. x
+{F) Tablet computer is a type of handheld comput “Te KES) x
+f both powerful and portable. LD
+(2) Supercomputers are both pows a
+Matching
+Match the names and events below. (-Guet ‘A. Alan Turing
+GPT-4
+- language model, intel
+{Developed the large net {Vi nate Al
+i . OF
+{@) Developed Macintosh heh oe et |
+; jicroprocessor le
+(3) Developed the first ms eer py DAP
+: that set the foundation © (
+at
+go Created the model development
+! @ nodern computer
+5
+tt —
+
+
+============================================================
+photo_2026-06-10_16-38-38.jpg
+============================================================
+ee idl . Bee SS == Spee
+ewer g : S a os
+on
+8 ao
+Sopp SS by a = eee
+. a ee,
+Soo 33 SOs > geo & le Re a
+Sere ©8822 Peprree & Bey ey bee
+Be 8 = g mas e a oe wees
+Sibipere: "thet oG be Lei) 2, 22h Li
+g S - 2S BRP phe 8 F B® be Bs 2 228 Cie
+Sy ae ea eee esi 3 @ 9 6 & x 2 ae ae
+SSS. eae Be B Ie EIS 2 ge Sa ees :
+Wet ee se ee Bee en oe z % 5 2 4
+now SE PEE § 53 Z ae : :
+B38 23 S2fls 3 3 a2 | pees gS a
+Se as ial ee 8 2 ¢&sas
+Se ee ere a = ep es | & \wo 2° ’
+Ger FE BE = g Bz =
+Boe ieice o ae = @ Bs E 3 23
+Bea Bs ae Bees ee a a
+Gee ae =a ee goo =: -
+Et 3s ® 2 oe. eo) 8 & =
+£ a ne <i iee pf eos 3 R= .
+a zh a> 2 te & SF a | pee 5
+& S i ee IS 3 = i
+s 2 3 = oa ee
+g 5S 3 & | 3 | S 4 a
+gE. as 3 e | ale ee. =
+BS Eg. Oo g | ae 5 =O
+3 Se ey ea & Es .
+& Se rj] 2 SP O38 .
+s Ble = 5 aoe 3 :
+; gh A a ly a 3 ;
+= Se S 3 we 2 =
+S ae 3 = & S$ A z
+o. = Ce =a B
+2 ead 3 4 2 :
+2 ae = 2 ES 8 § ;
+2 ne o £ Si 5 a
+2 aes = = g .
+e a a g = 3 ,
+Ss Fae] = = | S :
+= 2m 3 &
+Z az a cm
+2 53 ; g L
+a a8 a a
+zg a3 5 ‘
+ay Z ,
+SS (eS) a =
+
+
+============================================================
+photo_2026-06-10_16-38-44.jpg
+============================================================
+a NOs . , a
+8 ® w . w g .
+5 2 Ben POVPr s 4 q
+sore Ree ee eee eee :
+es S bwoe! were be zeeei eso? ’
+SSeeccch FSGes EEE Gs G833% FFE: :
+Zee e ° st RGs 2-6 Fegan 3 S@eze
+SEER CESS 4° GE Roget Erie 227%:
+BSS GFas § Bq eree ee 22298 272 2
+a ge + eo 2 at 2233 2 5 5
+ee efe & r Baetles 3354 e 4
+GEE a5 pe a ae E :
+eats ae be ad 3 A
+& aoe B 3, 238 : ,
+4252 g a8 3
+£208 go 3 .
+eae ss a —
+2298 23 4
+e Se bs :
+a I ge i
+ES = ; £8 3 A
+a S Be 2 _
+Us * 3
+3 z 36 3
+eo eae 2: : }
+et a i
+j ai i ;
+Es ag 3
+A . a
+of ee:
+re
+2
+a) a ®
+rs) RY
+i) ¥
+= ir a a
+ii on. (3 Te ea a 2
+2 S TO) e “aid f
+- Pe oy oo ae
+z Bo 2s 5 aye Ag Be
+
+
+============================================================
+photo_2026-06-10_16-38-51.jpg
+============================================================
+2: ae fsa OS 2 Se 8 fer ee 3): = = = =
+- |
+= —]
+o Pa, ie
+Pe
+ee
+Ss pose
+S eS @¢@ 27 88a y a
+Zz ow =) SS Yes & See
+5 Sees F aoe es = 8 7
+4 S EAP 2 ee 327 2 oe
+Bose cles ae els © 7 te F ae
+8 Ser PWE |; ee sies sre & Bee
+= Baie legaee|2 2 22 3 a
+ys Be 5 SBe52)3 s a2 = § a
+In = 7 ee Be elReeBRal|z S Sec &
+a 8 BS Sleeeaeis ~ § ¢ 4S a
+a a Se § zeal ee =
+8. ae pi, oc Eels etae .
+e a8 je (835 72/8 ge 3 a
+8 28 Slee 53s )5 ee & -
+$ 7 =8 fb laa Gro) = ba Sa —s
+5 pe og |g § a oS _
+8 & é = 2 8| = aS =
+= ne plese 2|e @ * = —
+gS BS Gt se |e8% Se)e 3 3 3 2 a
+a ge | €leec¢8 3] 2 it
+& 22 sis8F&8|3 Boe 8 -
+8 e S88 25] fee lt 2
+SS 83 S128 22/8 £¢ 8 .
+= eae leas 2 ele 33 Be
+Se eT lee cs 2|é 3 .
+8 aR ale 2 g3 gy Be Bs =
+z eee ok ae = a 3 e
+2 ga Pa| Bes F 3 3 —
+: pee | cau 5 E 7"
+In e g aa
+z 28 a3 Ra@5 2 g¢ :
+a Bs Sd e Sao 3 a 9 :
+i a8 g goes § 5
+rs [ 3S = a
+CS aon} ag 2 > :
+S| S73 a A
+2 eee o-n = e :
+i & eo be ;
+3 e | 28 5 > g .
+SIE PE | ae kok 8 (oe
+7 8 B22 & ‘ -
+ais S
+g ox @ 2.8 |
+ES iewe: | Sa eR 3
+° € B22 5 joe Best ea SS
+EF Pes foas 9. SS 2)2 4 4
+: a & ore Se
+ae te: a s
+i F@e Po
+
+
+============================================================
+photo_2026-06-10_16-39-05.jpg
+============================================================
+8 i) ® B= Pe
+= |v 4
+gor Bevote = Uare ge YOrr ss € 8 —
+Co ee @ See se g2 = ae
+Bele aoe 8 WEES Sona Sescses S857 72 5 BF F “
+= ren pe & ° ae os SS Rene g $695, = 3 ee
+Bike gee | FSS2 Shit peryeh iis *: ib 2
+Be eee ccc trai *s “i ge # 5 |
+a> Baees asgG 8 2998 fare cy he Pgepc eae... OF 4
+a 2 385 es Se &£ SEBPE ERE 5 2 a he | ae
+Se g 28 8 2 Gee 8 eag Roe? ee A es
+aro cs 2 3 SeeE & oun . = _
+3 a 2 8 Bien ae al Po
+a & £226 . ey a -
+= 2. 8 a eS = -
+2 3 Re 4 a & 3 i
+3. e 3 5 5 = _
+@ 3 £ 2 g = _
+4 5 4 S |
+2 a ee
+& g 5 = = _—
+2 5 E = 24
+B g = 2 8
+g g 2 s. = ie
+Ss 2 a ee
+2 3 3G
+z g -.
+5 £ Do
+Be a zs
+
+
+============================================================
+photo_2026-06-10_16-39-10.jpg
+============================================================
+5 : 2 :
+ese e .
+= cs
+§ oe
+Pe Se Oey, @ 4
+OU egal : = Foxe -
+cf > Fao EF ‘ Sy a -
+Bee & FRRS FE ESES Ss Bo 2 ge) -
+FBG BE Foie be soon SESE 3 Bogan oC TP s a
+Sok @ Beha) 2ees Piero 2582 8 BEYO FE _
+B25 ae = == ees e Se Baege & GEYO & a
+Boca & gf 8 SREE ERE S o 38 See ey Q662 3 of
+f° = aE p> geSa SESE Fe Bake 8 BOse s. 7
+Enea s ge & Sera gg” PE Reds & Geox = a5
+See sg S ge2eanaF8 ce Lae g 8 end Ss
+ral oat Z § Soe ais eo are Ss 8
+pace a Fy 22 3 2 s e358 3 :
+ee ce lee 3 = ees2 3 2
+a ek e f22s ¢
+a Ss a ae pe 9 :
+58] S Se & 2 Becacs
+5 28 8 aes aie
+a 2 2 3 a5 Saeed” 3
+g = g z
+a5 5 aS 2
+28 s e208 g
+g = cies 3
+i c ae a 5
+g G Seg 3
+3 £ AE Ge 8 :
+= 5 ges J
+5 3 ine a ~
+3 a Ge. 2
+2 g2 8 Es
+= ney a
+& at Se 3
+8 a 5 [
+2 Ss
+: 2
+Ra
+S ae
+ra &
+iP S
+2 .
+= i
+fe} 3
+@?@ " f |
+& e
+7 b>!
+FOE
+ss s)]
+&) a &
+;
+
+
+============================================================
+photo_2026-06-10_16-39-15.jpg
+============================================================
+4 ..
+ae i.
+5 8 —
+g 2s Ss
+rey 3 or: .
+| ise 3 g a .
+Sees - és i ‘
+z Zia Fa is
+wD 2 ley 6 Ae 8 :
+Fils & a é i :
+& = 8 2 ile 3 Bete 7 i
+aaa 8 ae ; : +
+es a Sse : \
+i as : : g —
+: a. Pa Z 4
+= oe cae i 4
+é é e a
+& EB g 5 & 2 .
+€ 2 = a 8 - a
+Bee ea z E } We
+= g s ‘4
+zr a ce ie |
+ue : see
+See eae = i
+[ j _..
+: EAE cs] —
+: : =
+: ; =.
+oe = bs ~
+i : .
+7 . oe
+a & ole g ee
+: s.
+E ree -
+rc. ee
+\" a ee | | 7 4 i
+St = i oe a - as
+
+
+============================================================
+photo_2026-06-10_16-39-22.jpg
+============================================================
+: : —— — 4
+s @ % . a
+eo een
+ES 85 S8ee0 z= _
+Peres FESPE Peos E we PERE S822 e007 FU -
+ei cy Ghee gia ? B2eGs Peiigee: 2 8 a
+Behn BO oe Bra G38 @ fees 26c5 7222 § S *
+2. a3 oh BS & os 2 Ee .
+ze zB Bence oR. 8 ee Petes ss FEE > 8 _.
+& 5 2 Eb) = Gee & F eee ees ef es St a
+"8 eB = § 5 g Ca ene aS, 3 foo = 4
+es 8 a a 2 EB" RE = z a = 4
+é 2 :
+] : E ee a Pe |
+5 Zz Ee ae ais Zz 8 a 7
+5 ae : |
+5 g = 4 =
+: : q : Hl a
+2 5 5 3 = "
+: z = 2 be
+= 2 y & é "
+5 2 ”
+i 4 2 SS se:
+a 5 8 :
+¥ : ; 2 =
+‘
+= 3 q
+A ‘
+Ee
+a
+3 .
+: -
+: q
+E a
+8 (sa) (ea) =)
+: i ia a
+
+
+============================================================
+photo_2026-06-10_16-39-28.jpg
+============================================================
+Ss S888888 ¥ w 5 |
+S sk S Peers rc ee ee PORE Ss POMP sg .
+o we § Bale Pee a eee ee sz EF
+2 ¢ g 8 4 mege & Fogg &
+Lc IGN oS 68 oe & 6 a3 4 Py é ae 3 ESRF SE
+ce |S Be eae 8 4 Mee hee Ss 382s 8 :
+Sess eS Riise iiee eS 28S eS 2GES s S
+Su eiG cee ea Ff fese ie Pei:
+Sete ee ys 8 eiehe rita OF
+3 = S = ah & Pipeuescaee & sass &F =
+cd i Ss 338 gga 5 -
+£ sts a 6. ne ie om BS. Z
+® |r eg * 3 Seg eee SB Peha es 4322 2 :
+a 2 8 Ey a2 2 2 = e272 ea FETE w
+|= & 3 oF & f 2 @ 2 Seen 8 g¢252 > :
+28 2 a 8 8 me eeee ate > -
+a 2 go Sd 2a os 228 & a a8 2
+#8 33 De ap hes Beet fer = a
+eS i eulg 8 o Pores 2 fe 2 a
+ae te a Bg 3 Poe Fee 3
+Se eu ibee says ae 2 227 §
+e |S 2 Coe k e e 2 ree ee
+es Le eed ee G Bas & £8 ; 2
+3 a 2 else 4 ag a £3 4 a
+= it Pog be Bg a. #8 3 _
+See & 65 8 2 ES ie =e £4 P .
+a a Shela ean 3 as a Ss 3 _
+=e 8 8 2 28 & 35 a 2 2 —
+Se = 3 ip z 2 3 3 re
+= aS < 5 3 a 2
+2 ¢ f-4 =
+—& ; ; i oa
+is . a s -
+o a % es
+= 2 —
+z 3
+\ ae aro 9 e) zp
+: Bye(E\E(e & F ce
+Ew s Lo
+pa
+5 mg
+= — aoe ce Se
+
+
+============================================================
+photo_2026-06-10_16-39-33.jpg
+============================================================
+e :
+F “ 7 = : a
+E S a4 ee : 4 .
+Hy Ke 8% G ee > a
+Z 4 SF 3 7 ae z ae » 8 2
+8 E 3p ef £23 Fae & .
+gs 5 B22 a ss & _
+Q ) | eS. : oS ee i
+: Hl ge SB ee | FPS
+z He 28 3 Bee ii é q
+2 Bs ag Be 8 ee E ae :
+G z Gee "25 EF § :
+& s a ae z: ae :
+z Ss a2 |’ 82 § :
+? a 2 iS] eo 3 8
+Z 2 E S 28 | ole
+3 3 ele ze 2 8 "
+a S a z 22 22 a
+2 3. 2. g Ps 2 3
+8 Es a 23 | = 7
+o| et S\ g = = = = a
+9 EF = ee | 3 .
+; = 23 2 =
+= 2 a eG A :
+= 2 eo 3 =
+3 £3 2
+S S 8 eB a
+: 2 : Se 3
+E EB = | 2 a3 : |
+: Al 2 g¢ a E
+: a 3 2
+: 2. 83 b
+O i Ar $ Pe 2 a
+2 g y) 2 Be a “
+“ F Eg = ec
+5 = ry a3 E
+= E H Pe yy .
+
+
+============================================================
+photo_2026-06-10_16-40-03.jpg
+============================================================
+wu 7
+
+gg a4
+
+1 I 5 ae 2
+| >| Oe ~S
+Zs [FP s laa ae ~~
+a as 7
+= SZ | Be -
+fa a e _ .
+es .
+o z 25 | =
+28 bee
+ala\o\cls | = F2 SS f
+Elle lele a2 - .
+a \s : ot i oe
+
+Qe 2 mw | 4
+OR ee im? 4
+ee le |e |e —
+= a ele |2 a shea
+
+eee ee
+
+: CC Tee Cis
+Ss ie a a. i RR eee . & 8s
+2. ie oe oo, Re a ee eS a Bee
+
+
+============================================================
+photo_2026-06-10_16-40-08.jpg
+============================================================
+a ee
+e Cn ER i?
+@s i =_— ee ee
+= 7 @B@F — —
+Ey 2P = ap est By : |
+gee ek i pose a ...
+oo Be _
+apa a2 ep ea oaeSee eg UOm> a |
+ees 2 8 g £ ® sossrse as 230: gs Sau SE a
+ug ga » 3 § pn ee HOR SISESE Gos = | o
+els eek g eocseeege (fee. TEFEES Bly Bs _
+eps” g28ss56 Eas So gee 38872 8 Ghee § :
+oO 8 5s $s SEsoe a id ¥ Re eg 5 geo A te ><-s 5 ig é
+— 7 2 2 2 SSor 8 E se 8 Be $s Zezoze ws 4
+a 2 go 8 BE FS Be os 3 ESSSER RS Uy a
+y G = 4 ies rs Hole sca cS Seri3 88 i us
+- g ae y ao ess S pe4ees2S “a
+zed 5 > es az oe 3 5252 3 a
+fa 2 5 ag gs 28 5° ss a
+a a Bg. 3 ac 3,28 gece s 2 =
+a3 8 ae g 58 & gS G ae ss 3 =
+g e 4 Fl 58 27 & 2i2=5 So
+Spo ze ik a Roe ese 3 = -
+sp 8 3 & : z ¥ estas Te
+4 Ped 5 2. 3 fe} 4 6 .6US aw
+a4 = B g g a & 2 4a :
+—_— ¥ 5 ra -
+oF z 5 peo 2 28 :
+—> % 8 e = s ii c Ss
+4 a 5 2 - ie 5.
+i 5 ~
+bs ¢ z g 3
+5 2
+es 4 5 8
+- g g oy 8
+st é # ‘| Bs
+~ 8 =
+7 it
+s* ES a 7
+ys a 2
+: =
+= a8
+®O
+3) "= F
+< 6)
+4 @
+
+
+============================================================
+photo_2026-06-10_16-40-14.jpg
+============================================================
+aes
+af w N
+* ‘ 3 4
+et © ’ #)22) ¢ s
+pete ee e138] 4 6 A
+de snes 2 | 32) 4 g
+e383 Be 2 |28 g 2
+Peoe nee Ss © 3 z :
+$72 5 8b 2 mee Z
+jag BBEHE g eee | estes] 8
+Ae oe BP Skee ee |B] 2 Ae
+BREESE ee 2 ze | R|e oe
+$5 8 ee i se | P| e a
+Sas ee Se a 3/8 & fe
+Serge goes 3 z sl |b] 8 ay
+See ky te S 5 BS | P| 2 oe
+Pee BAL pa 2 Ya| b |e -
+Baec es Si a3 & Belle | = . 3
+Fz S38 2% 55 5 alae
+L 3 eS = a i —
+Gl a\2 eo j SEI E| = -
+&\8\e 38 ae Doe e ila le «a
+3 a a8 = a ES s/2/| 6 | 8 q ’
+Ly 3 \e o. ae Gi = wo 3 geleli Ga.
+(= e Be > ere Se |
+ele! od a eS i ee oe & ls ue
+a BE ee ealeee| fe Laie Ae
+S co e| 2 /gE/9|2 _
+3 ne | = jet le] a
+> 8 28 Ble |elzl|2 Bee |
+EI =3 > elf /ee/8/> Be.
+a " Be @ - ~ ele les|e(2 fee. 8
+a Ee io] i oe 885 8/2 |eel2]o Bw
+Es a eee ta Se 832 2/5 |/¢2\/2\|3 Be
+i eee e 2 2 é Ea B32 = @ arleice —
+Bees fe Ste ae eines? 2B /s ast
+Boe e eae, ieee & a Wak lc oe
+ee Pao S * Wee 2
+Comer Bee 2 Js (|
+2 2. oS &. ud oe 3)
+[oes ee ia -— hC
+2, ei a i a
+z yo
+— Ez = |
+\ mee aay la
+eS alk a “a ea M8
+* a eae a! ee ie
+. — | as ue oe : E : a
+lane . a |, a " o a
+fr ee TATE 2 ae a OR aime CO it: : as
+
+
+============================================================
+photo_2026-06-10_16-40-19.jpg
+============================================================
+e So
+a —
+@se 8 ) s as -
+—~ oo = - =
+re ee 2 Oe > = SOS eS ons Ps Sows as [:| | 7
+ae a BSQF Srey F Per 2 aon Bene = 7
+ae ay Bess Soop es ia B Bags & tie see & Ss A ‘
+sa) SU be 2 Enos 8 Ble a s sarc irri § 8
+a a 28 8 3 Ppmees see eS —
+fe os B etege dbase es es 8 8S
+s 8 = pee > 238 8 BM S Boa > 2 3S o
+ag 3 fe 8 Se & Res BR Bs Sales Ss =
+a § = & e2e 8 @Begag “e eees & 8 ‘
+Perch we) ° aoe ¢ BERG? e722 3 3 .
+Be & 2 Fees & Zoa~é fae 8 s
+Be a Gsog & £8 Mie eR oS =
+ieee) & BRS & a see © paca)
+one z Bez é poe 5 S &
+s 8 . ¢ 8 Ps, Se
+& 2 S 5 Se i} a = Ss
+; 2. :. = e Es i ea
+3 g 2 g 2 3 < :
+2 2 £ g S Ss L
+e m= 2 § 3 s Ss.
+g s 8 #. 8 g =
+8 Be) eo a
+g if & - 8 a
+8 3 ES 2 5 ac!
+a EI e 3 3 S
+3 EG fe) 2 & —
+$ oe S i S :
+fe)
+EG 5 fe y
+2 ze 3 g
+: 5 =
+2
+E
+8
+A
+a
+B
+nog
+3 =
+®6 ae
+——— .
+ss
+
+
+============================================================
+photo_2026-06-10_16-40-24.jpg
+============================================================
+——
+ae bs.
+= e B= |. a3
+Dorr s Beso > 2 sorr =< & |¥ os 8 :
+Rory — Poa =z OT 2 Soe
+2x3 © Meet sen garter & 2 2 Zoe 3
+BREE Elevoli Seb8e 22chs 2 8 EB i 5 7
+Bee dia ee Seba oe to eiiae = B & & © a
+gigea [gett dete k asst ze @ Bee: a
+ea oS mp ch g ae =
+gaa" 8 lugs |e Beate 7s 5 of ee
+efaQs |Seel|e Saba 2 em fe eee ee. 8
+REEL SE |Sokle geet a g es 3B 3 g
+ee a a 2
+Si 8 a a Ef 3 2s
+Bees |euele boa & pea) tri ae
+$3 Sear ne os 4 5 < Boa a
+3a6 ey : a Pipae _
+8 ¢ 3 2 = ° _
+ae Be . £ ze 2 _
+323 3 e 8 2 :
+& = g = fis a“
+€ 2 2 3 ge a. *
+8 2 : ZF |
+@ £ = |§ 7
+3 é ae |
+ES 3 g LS _—
+F ES 3 CF
+» 2 IS fe
+a 3 .
+3) ® * _
+a oy
+¥ —— ey
+. SS ee Ns Te yee -
+
+
+============================================================
+photo_2026-06-10_16-40-29.jpg
+============================================================
+=
+iii ee 2 : SS
+ts
+a o
+8 /
+BS @e > w =~ 3
+= & My (fe ear Soe, 2 a
+ee > fa po s §o S sey vo < a
+ce he Z 5 Bee ose Boey EF a
+fo > gs a RY Perey sei exces a
+= a pay or uy 2 8 Saas 3S B2E2 8 2
+ey 2? a 5 > 2 CC S £222 3 53 ins & aa
+= ay : Z Ea aga3 382 BRL ee :
+lke asap ce 38 fe 0s ea 328 eee
+ae 3s g eee Sis | 2 Ss 3288 3 43 ees 3 5
+Seas = epee s @ g823 393 eae ¢ .
+= e a Bope © Cn ree Sg S. a.
+ere = fe 2 Bae Bees Gar Seas & a
+i z x 8 ging Ses Beet e iy
+Re Ss it Ho BE EE sos ae S oe
+ope eae s é a & 28 See 2 Ra 3 x
+a ie oe ey ee a aioe Be § 7
+5 oF a4 se B _
+Bois eps ae A a BeeeG 2: a
+Pee he 23 A See
+Pie Se |= = Ey g8 323 ee
+ad 24 2 g 86 & Zp so
+ie 2B ke g 23 ane aS
+> eds 2 It 8 a 28 a8 =
+> & Ea 8. e ee ase
+> «/E oie a g EE os t
+3 ER > y
+ee s Balen! 3 BB = &
+f 8 lo op ‘ $ =
+8 5 5 a : -
+fey be 5 I~ 3 g ce
+le & 2 € e -
+BS ¢ ee 5 :
+iS z ED, 2 .
+5 é Q L
+> El 2
+6 Le
+= g Pa
+IS 5
+E
+s aoa s
+. e E f
+iS 5 #8 =
+fae we @ © ga
+“
+os a) S.
+S %
+=
+
+
+============================================================
+photo_2026-06-10_16-40-37.jpg
+============================================================
+Be rr =
+3 2 z a :
+Ero O82 z 5
+et cies S 5
+3 oo 2. o 3
+Has Bd & @ a 5
+oe 228% 3 &
+B oe 3S & z
+Bam FEz8 Zz § F
+ohh 23 El|o| 2 cs 2
+gst 8822 || ]3 | 2 3 :
+Re pei ae ele le | zB 2 bE
+2 S225 Fa x ea Eg 8 oo
+z Beas |8 3l/e] 2 x 7
+z Bac pteenidalie: |e oie 8 |
+Ss 2 Beg 3 a z Be
+be ges 4 oS
+SS 3 2 F @
+iS a3 2 g. a a
+e © af g 2
+8 vas S Slee = _
+a a8 Bales a EB
+EER gee lelelel a ig ©
+a Bae |ol2 |e] 2 go
+BG zee l2l#]o| 2 E oS
+8 be A 2 Zl o § a
+2g cee ala :
+= ice & 2 rs
+iy ics wes = & 1 F
+cee age P a ,
+EF 3 Bes 8 se —
+3 oak calles s
+2 Bee lelole| & 3 _
+& S a é Se
+A ogg |alsl=| 3 2 oo
+Solel oe ee ie a 2 Co
+Reel lel elce $ oo
+Blo e828 5 g Pe
+a oulbspoh ass & 3 ee,
+ir BEG oe
+g See
+S = OE iL ze
+ue =
+\ N |
+a 7 ok ee 2
+es: . I ee el
+
+
+============================================================
+photo_2026-06-10_16-40-42.jpg
+============================================================
+oh acres ena oe __ _ 2
+: Saas
+oa o
+; eae —
+25 8 SS a 8 7
+je we Bee ee ESF Se oboe > . 4
+2 LOS iS Ses She 8 Beas i q
+see ee setae 8282 ann2 S
+= &§ 3° eS = Se eee mief2ss5->5 2 :
+oe | eee ame as 4s S BSG SF Ss
+:- SSeS seh ei! Ok esac > ° o
+is y Pees ey  6|=|6l6hBSSS ae
+es a Sapo me laments i = =
+= Ee 2 o om
+ee ; 3 | a
+E ee e “
+“ a mere rie) fh bs =
+Baye) a8, hae .
+5 3 ea ees : |
+zi a) 3
+dg Sa (Oa z
+g 3 pe 3 i"
+& an 5 =
+z pee |) B S
+< | eS
+thie ager
+z cee ec i
+sn Saal
+(20 ie ae
+eS +a y
+~ n ef Wee
+— anne i acre aa
+t PSG etal Win fat Ait, Bc —_
+
+
+============================================================
+photo_2026-06-10_16-40-47.jpg
+============================================================
+®@ese 7 s B= o
+soy 8 bore = yoy as &
+838 8 > =z : oF}
+a 8 = PERE E SSS85 ak = ‘
+83 = ce BES Hee eee Soe he 5 2
+Pe ee Gigi cess 2 F
+2) ge oe SEES BSE 2 2 8 3
+eee ek ce eee fF 2 § a
+a er i “f
+Spe & 2 g EE eos 8 8 q
+¢e5% § 3 £2 ae 8 3 : {
+Se See 2 Cis oo —
+2 ce é oF Ss 4 *
+Bie a & -27é¢ — @
+6 a 3 & a F 2 —
+ee : ; § Be
+3S : 2 Rc
+Lise £ pe mi
+B38 8 a 2 = : MK
+hele Z E oy
+Zz 5 o A A t.
+iby ? : q%
+ee te 5 be x
+é z a —
+: 5 3 a 2, te 5
+: F Pa ee
+E ia
+ae
+7 \gey
+Lg ae cinea
+a a 2 De hay
+= Z @ 2
+| GES Y
+o : pangs Hees 45 4 aa 5 : Sg
+r «& FT om a
+4 a We ; Ea Bt 8. ee ‘d p 7
+
+
+============================================================
+photo_2026-06-10_16-40-52.jpg
+============================================================
+i ee , abs
+, aia er ee -_ : a ae
+= Se
+- Ee
+S it | .
+= SE 8 4
+a gre § eye ‘
+3 DP eF>5 gs . § ik
+ff & Gifs a :
+= : Len 8 N as
+sik & eee 6 .
+zs eek & :
+Bie Bae S fe Ss Speed & cost per bit 5
+5 Leh goed = @
+~ Ps a >, S
+g ae g :
+GSO ei Bee a : _
+z Bod =
+eS bP Bes gy z = ;
+26 Bee ja << s B
+e ga 8 = a) z
+s woe g | ] = ‘
+= aSoez is! <a £ a
+S F358 = | :
+aie ES 52 Se . g :
+2 EF gees 9 mez
+z Bees 3 8
+4 SEER 8 i~] Qa] oa | >
+a R&o2 Z | A 4
+3_& Se a8 é | = 4
+8 gB iP 4
+3 S Deere | Je =
+8 5 i %
+2 Pa 5 | - bs,
+Fed al £2 8 L~ es
+£ Bo fs .
+Eo she s
+FS} - eet 2
+£ we Ss ae
+& =
+cae: gE
+§ Py a
+& ea
+f 38
+BS 2S
+5 isg
+: i
+8 \%
+
+
+============================================================
+photo_2026-06-10_16-41-00.jpg
+============================================================
+as
+&
+vor x e 2
+et aS yvowp & Te
+Spero s in een = Bae N a,
+2 eee SS8t5 Sa Se = = a
+g222 3 Hee SoS e anon BE Sone ey & ~~
+EEG & ASSES PEE s BS ous FES a
+Eres SS SReF = aa eer :
+oa nengee les) = Bea ¢ eae zi 9 8 :
+Bef =£ £2 gpa 2 BH ze § 8
+ers ee Bae § Ea gz 8 2 2.
+Bea ca eg 2 Bg 2F 5 & és
+g  & Bea & a8 bs 2 8 >
+$38 3 Eke ag pes 2 a
+ce ahs gee e a3 Este 4
+hee § ie if pe
+E 5 2 ge 5.3 g8 24 ry
+a 2 Pon 2 Sab £5 2 -
+2 8 i BG ae a 2
+a 8 ans og oz 3 _
+s . Z = 2 —
+a ae oe = 4
+& Q oe = 2 a -_ =
+3 g gh 33 & | 2
+& B ap Es -
+3 as a —
+2 ae = at
+S 5 ae Z iy _
+£¢g g | |
+Z : 7 Z _
+é iS g = |
+3 g & S |
+a = |
+. ; é g =
+g —
+z 4 8 : | _.
+eS han 8 a 214 ot
+* zr
+Se 7 mn anTily —— as a a = Bos
+: a —— | —— —
+. we a oe —
+8 ae oo =e @ Ga
+ae ae a | oo, >, Be
+a. 7 — « a
+
+
+============================================================
+photo_2026-06-10_16-41-06.jpg
+============================================================
+ie Se aS
+ee a : a
+a . eo
+s ie
+ay ‘ : BS i
+aoe SOPP om Sows = w Satie
+ee a Se GF epee rd ana >  @
+
+a | g -S- foes § SSEs =. Z
+Seen Ue F FFs s RA ton0 SS8Se SSeSseens Be
+ara a BSQ PRE 8 20 Fee sg SPURS > Stan Sores i a
+soos & cag pe hE 8 g SEee YOee ge t
+Sees as alin ee ee eae Shek & ‘
+
+: BS S86 © Sees x” 52 3 B
+Da Sew oc av z i vs
+aa a aie
+Be g SeLe ae
+ES a3 2 % ¥ q a
+a 5 ae —
+2 a3 3 a 8 8
+Be g aa —
+> 8. ES +
+3, z <4 3
+8 b 4
+i 2
+5 Es .
+5-3) a —
+} 7
+3
+Eo
+
+
+============================================================
+photo_2026-06-10_16-41-10.jpg
+============================================================
+- E
+scan atin er ee ait \y
+wv Be B@BBEBE —
+= Sede StS
+eadibl e Sa oY ozs
+a 8 % 2 ee ee
+= & ee 3es 2 F wo é
+S = zs Geee eff fs 6 es
+2 3 88 Beeps oo oc 35 4 8
+| ae | Be Pare Cre len eo ls SF Ss pa2338
+eo |eoe a as |s a e peue ee 6 8 2 n 8
+eg b FE. - Peet ce Fe gif
+bg Bie Spee Ce me £5 50828
+S aE = 2 8 #5 a g Ys B
+° & 5 ae 25 3g Se a Oo
+sR ee Ee Bente: 2 3608 ~ 5
+je l§ — S25 g Pete che ¢ %$F2ig a
+s ec eo Sos tee a 2 a g Bs.
+a 8 eS ec * 3 & Be fee 2 eS a
+=e a ~ hes Ce B See of
+z ge Ban eee a pe ee
+eee Pee yg fei
+g 5 ‘of Cae > Boe 8 3 :
+3 es a ee ft = 2 z ‘
+= a gz 2 g bi
+= g eye ao < 4 Fa
+B le E Y ges a Z g .
+a EB i, eee & 3 -
+s z o aS i 4
+eS A BFR ¢ P i
+Ce “ ae | = E
+i=} S £3 3 2 i
+FB 5 2 3 yh
+o a A | Ao
+ee g Z a
+eteaes 3 8 2 -
+2 8 = e Ea a “es
+S 2 Fj g 3 fs) BP) Ye
+5 2 2 € zg & (a) B) & Ee a
+=e a 3 € ap rie uy
+3 q a hs lr Fe Tee
+-F, . oe
+: ‘ ‘ ; > |
+I : pas , SENS eS:
+oT a wey i ‘ oo vhs
+
+
+============================================================
+photo_2026-06-10_16-41-15.jpg
+============================================================
+aes sf, Bee 3s = Die oe | peerage © a SaaS
+: aa. Foe
+ru i ee
+a
+Ss
+= Sey a dale | ae
+a Pa Es = |slelg & ee
+onal g Bee 2 = KIER -_
+Sa esky & Beek ee oe Klee z .
+5S SF colt a eskie le 28 Pe silo 3
+£zg Rei Ps 88 @ £ zs |S a7 | |g ls = 3
+=< Pa aad oO B pre a & & ge Bs Slee ° a
+cn 5 es pae - = Be Ba |F|=|3 g 8
+> els 8 2 az z BS Be |e 3 8
+Sy a> Fy So. sy aoe $2 & =
+Cpe 2 & ED B es Es pate & _
+= a2 28a Se 2 &¢ lelz[elalsto| 2 a
+~ aS & acre eed 22 IslS|S[5|219| 5 =
+Ss es BF ae 54 § 2 S\> SF laizisisinis| = oa pe
+ee ed eS eet ate as 2 lo 2. SP lolZloe| = _ a
+oe Galo HR Pe. [s— gs = ig| |@isjzle| = ae
+a2 erie us oe Saehee 9 1s) |xelcia| 2 eS
+Qe BS 5 38 BS s |E| \SlzISis| = =
+LS 2 am EF eo BES & PY] SItlE|"] =  -
+. = Bs- fas 3 83 e is 3 |
+3 oe 5 ga > & 2 . —
+2 ook 2 ge £25 2 Ole = 7.
+Bs 2s Boe is apes z é z Sa
+73 = Sas Soe 2 y § oo
+See Bae ball 8 2 6 ous eI el a
+Sie te Se eg we Ee Ss 3 8 a
+S34. & é # : 1|3 ——
+ee 8 cae él $ S| |= =
+pear Be 3 : Ps = z .
+2 3 a g 4
+= oor § 4 & a B 5a |S —
+S 3  &f & oo la 2. . EN Ta) e
+= S s. oS g ak z .
+Ss » | Ban 2 # 5 5 ale - _
+Ss, Se Diy a aR 2 fe lole 8 a
+Sie ee sighs :0, B E a a|c = :
+Sas Be 28 - | ee = |
+° ES Bone Bs EF a S|. a Ss a
+Se ae a @ g tee & oe
+3s os gs ge os é bale) z =.
+ae Ba Ss < 2 ala 3 S
+ye? mS Se & 6 i 8 Slz 8 eS
+© S & Gals a = EMIS) 2 oe
+s > es g Ea alo ES po
+> ‘ 8a é 8 ® pS & =
+: 8 g 3 8 a a
+8 é al, ovine s a
+ae SD iiat:; 3 z S
+= eas ES 5 2
+= 2
+ie —
+> a
+
+
+============================================================
+photo_2026-06-10_16-41-23.jpg
+============================================================
+= es
+: = :
+io S “
+Me) he ay
+AD Pe | \ , |
+4 ) € \ eas ;
+\s
+® @ a =
+es ~ = S ie
+@ a 2 ~ eo /
+= ae.
+hee
+gone | a
+wer =
+FEE? his
+sfeg a.
+pe © ne Pes
+47 ia
+a
+\ rT j , |
+a veri = |
+a = wi “Sa ee i 5 Loe
+iy Ns . % 8 i.e Fang & 3 i Pp re 2
+
+
+============================================================
+photo_2026-06-10_16-41-30.jpg
+============================================================
+—  — MMe 2 oF & Ty
+a + {2 A 2
+3 : :
+e q a
+Sos) baee s
+ew os Gee BRO Sows 5 = 5 4
+See Gee cess? 52. t fe bones 8 [|]
+PS soso see s8esi F837: aun UO
+DS ee ae = Besse "" g is 3
+SOS oS aea5 8S Oates z 4 Bs
+GS Be cae Slee 3 3 oss ;
+3 esse & z 2 2s
+g a z ma 2 &§ 2
+i s § 2 a $8 &
+2 & z e a we
+E i - Z : 2 oo
+: a § ~ z = %
+a 2 & E =
+E 5 2 3 cy
+2 = 8 § “ ‘
+2 a i 3 a
+g a = :
+2 i : '
+o 2. ty
+a e '
+FE = “
+Z 5 :
+: :
+g
+e
+est .
+e oO fy O 6) § .
+se
+
+
+============================================================
+photo_2026-06-10_16-41-53.jpg
+============================================================
+ee ees ee a
+ae = =
+ll Eby amet) — ‘ an Sa
+falelafs(=[e Beeeeeeee? Beene eeesy a
+ae | ee late ee ea a a Mee see SR is
+ee Pee ees ee 2 ee Ss BE AS
+a Bl Sen = ses. Sl So es BEE SES Sr ag ’
+Ss fe Ss = ;
+20 P 2 + 2s
+3 g .
+ee was 3 i z
+fxs: eat eincy (Gy eS eee
+-((S\Shk b & ek ole |? EEL
+ec) eased Piveede Ee iik RRS
+Eee Nee eS ie Desa Seale be |G ks i ™ “3
+Se y pre fe 2S | |e wl fo 2
+Slo lS Es ema LA Lt |" bs zZ a
+2l2feEe & 2SFES seb j i
+Saber = £\e\o |= [eS 2 hse |S 3 Bad al
+ve . 2 GEeSEEEE! Sc eREEEE: ’
+i — lo |e |S6E SES 8 stale In =
+“ “S| nke\s = o\s lo a a has + 2
+2 =\w\mlelSis © > Sle ° pei if PRE Ez
+Bale ale oleae o Bolom Bs ee ecg 4 ‘
+2h pale [ees eS a Se mE ke 3 Z ij
+ee : BS gas bers #4
+hd dow # BIS «7%! PF f Is > nd a
+~ P(s = - | . iE
+eae fed wis[ S035 S42 SE fe E ‘|
+; e\—loee bd | RRR EE Y &
+i og a at ae, S Pee est +t SF ak
+es RT EE ew fe BES i Z wus 22 2 DE
+([a(slegls f[f-faes  iafsii-* A
+SAS To Meee | ee J aes andes Mf= (GS) s- a oresr es a
+' ames! eee pep Se fer uae ye | Puts Aeeve F Eo
+= ilies Aa RS = asi * of fee
+ees io uae
+& ni Fug 2 wee
+\ 2 voy # - 7
+al CO )—, a ae REIS SES
+\ ml eps -("9 rapes 2 by
+Pao ae IS = = eo 4
+wn hie uP ie 78
+— oo Ro | ' q ef a oe
+~  —_ PS isi PEN f og
+
+
+============================================================
+photo_2026-06-10_16-41-58.jpg
+============================================================
+W = FF
+mS s vOmD> A 4
+PR Gy = forse 0 es .
+
+= 2 ° Sopp 2s
+SeBB 8 999 E ros = N a
+eebee FEST s diosa Se s .
+aeeg 3 Bhe8 & Aes RE Zowe F 26 sees |
+eed 3 eaeete F mses 8s Big.6 Sac Coen is = oe
+ase8 & Sasa 3 Beha Sees s Uyrpsee = -
+Bee: § sane 2 (ees e gies = area See A
+aP2 3 sge8 5 Boe € > 5RE 2 S gaze 95 2 4 S ae
+Pee bee s gag gafe F seen 42 8 2 § -
+Peau ges 5 £ G8Eee ‘hes 2s 4 a
+Beis sae ebSa & Saal s eee 5 8 Bae ss § ff
+feeee gene & ao 2 Gee: Bee toe. .
+nel as ge 8h 2s poe ge gi 73 6 8 _
+pe sega 8 fa 2 ages 2 aoe, 5 3 2 Cy 4
+i figs t 2 9 SEtia i 3 |
+3 Bee 3 3 a
+# ghee f ck ee —
+pale gag S ee FEE = -_
+Fo gga, 2 Bs 2 -.
+Se Es fo ee g Fe
+eae Bee 3 _
+Pras bee 4 —
+ee i =
+§ p & e es
+a = 2 : 8 _
+5 B § e .
+8 5 g ss
+Fy 5 3 4 -
+g & - |
+; : 4
+3 4
+a S
+i) O 4
+O oO 8
+(99),
+7
+a ‘ay
+
+
+============================================================
+photo_2026-06-10_16-42-03.jpg
+============================================================
+ae Aol eal
+x = a ©
+mas BBE
+Pe ea B vores 4 yore a
+pi ee 2 5539 5 SSE:
+ie} ae Ce Supers. Sogo Ob ee & E
+aS eee PS eis 8 BESS :
+38 plete ceo Gees ee he F
+23 0 Se ee es
+Ce | 2S a
+Bg > Ss ¢ 2 Z S 2, 2 eee -
+pele a 7 Fhe 2 @
+2 3 Be Eon = g fo
+Ba ¢ ee Gy g z 2 S :
+: é eae sa} Qo a .
+a[ a eb; a3 :
+zg 3 iE oes 2 g :
+oe: ere A 2 5. Fo
+i ge zg 2 a)
+a e ae Z —_—
+3 E 2g = z ae
+7 ES g 5
+. eB 2 2 fp
+ay Ee 2 s ff
+eed 2 é ie
+18 Fe : ff
+z| § 2 |
+e 2 Zz oS =
+flees 4 3
+3 & a re
+1 : z aoe F Ss |
+' Pie ele t om.
+i gee O 2a
+Pe
+-— ae). — (Oe a
+
+
+============================================================
+photo_2026-06-10_16-42-09.jpg
+============================================================
+—— 2 2
+py he
+coe vOp> . . =
+ee CORE ae bore 2 one BED
+Be eee eee ee ed zorcF aan. 2 = (5
+eee eee *e eke F Sere ssaits
+= Le Pome re vo he he BB a S Hew ee ss oe TOs
+Pepe eee cae (|e F525 SEBS saea 8
+R&S & Cope eeeee ea albll 2 gees f 2 fee STs £3
+PeeWee eee cee 8 FPS > e SS Seles F
+mes 216 gee 8 2 Spgs 2 £328 2 Ae 9 au > Sw
+gBioS : a es rs 5o F SEB 253 28 =
+& 3s 3 a pee 2 ae a4sg¢&s
+e eg 2 8S 8 i ease a8: 8 Rees 5
+es 85 3 : Pee 4g Be. 3 S
+Bos 006 oe = Bee a. SS 7 2°s ©
+2rd s . 3 8 3 =
+=] a z 2
+04a 208 = a 2 a
+ge P = 8 g ec 8
+Bs. 8 E i Z = j
+oe 9 2 = 5 3 |
+AS Ss B Es Ea 3
+2 3
+SS £ g = S |
+gE z 2 2 a
+Pa : = 3 2
+6 6 2 5 FI
+: a 2 a
+Ey 2 =
+2 e : 3
+5 g 2 Fi
+: : :
+5 g
+5 &
+oO oO O
+) a)
+
+
+============================================================
+photo_2026-06-10_16-42-15.jpg
+============================================================
+—————_——— i ess—“ONSSCCS*S
+2 i,t oe 2 ena
+Q 43 555
+Fei Se) 37 S89 35% =
+BRE Gee di Riie2ei = §
+Sacer a 2 ny is a
+ence aes S53 s = => 2
+e aunts E eg gon ¢ 3 2 S
+a
+ae ee 2 pecee es 5 Ff
+38 5 ee oS a 2 2 y
+ea g Ea 2 az 3 :
+=o 3 eb 2 = pes
+Bee tte re UF de
+SOee ee eek re OF Sig
+38 £ Bo me oor
+gr eo 3 2 2 8 eee
+28 $8 ep |B# #24
+3 58 2: Be :
+a 2 = & QP Poe ¢g p
+3 Be Z: 2 3 az 2 -
+3 # ae ls ¢ 3 22s _
+3 a foe ee 35 2 4
+a & 5 22 as a 2
+e a8 bate = gi?
+ever: Peart. 3 B08 1h.
+2 2 Pd * ke
+| : 2 Pa Ae
+; t i by
+z fF
+: E 2
+Pieeal ct GO fr.
+; z 4 AGE 2a eS
+e s 2
+\ 2 fe
+js i a. Maa ty
+ae 4 op Po ae cs ia . |
+> ie eb. ae i ro
+
+
+============================================================
+photo_2026-06-10_16-42-20.jpg
+============================================================
+Pee f
+Le i "T “ye a
+meet | Me jad) |. ya
+k | ie i Y i | ae. > a
+i 2 ie . hs
+E be { iy! - | @ 5 4
+f " { | ® | z
+t a ib 4 Fr q
+I: 4 4 i H i | i i 3
+
+a ey S : .
+E z E E 1
+Pi a es D
+a Be a
+
